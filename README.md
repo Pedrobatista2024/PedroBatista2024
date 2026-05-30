@@ -3,7 +3,7 @@
 
 ## 🧑‍💻 Sobre Mim
 
-- 🎓 **Curso:** Análise e Desenvolvimento de Sistemas (3º semestre)
+- 🎓 **Curso:** Análise e Desenvolvimento de Sistemas (4º semestre)
 - 🌍 **Localização:** Fortaleza - CE
 - 📧 **E-mail:** pedrobatistane@gmail.com
 - 💼 **LinkedIn:** [linkedin.com/in/pedro-batista-neto](https://www.linkedin.com/in/pedro-batista-neto/)
@@ -12,9 +12,12 @@
 
 ## 🛠️ Tecnologias que estou aprendendo
 
+- 🐍 Python (intermediario)
 - 📜 JavaScript (básico)
-- 🐍 Python (noções)
 - 📊 SQL
+- 📊 Apache airflow
+- 📊 docker
+- 📊 Apache spark
 
 ---
 
