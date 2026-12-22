@@ -1,56 +1,27 @@
-# 👋<img src="https://readme-typing-svg.herokuapp.com/?lines=Olá!%20Meu%20nome%20é%20Pedro;Sou%20Estudante%20de%20Tecnologia;Bem-vindo%20ao%20meu%20perfil!&center=true&size=25&font=Fira%20Code&color=7FD2E3" />
+# Pedro Batista
 
+Formado em Análise e Desenvolvimento de Sistemas, de Fortaleza-CE. Busco a primeira oportunidade em engenharia/análise de dados e construo pipelines com Python, SQL, Apache Airflow e Docker, com atenção a qualidade de dados, testes e documentação.
 
-## 🧑‍💻 Sobre Mim
+## Competências
 
-- 🎓 **Curso:** Análise e Desenvolvimento de Sistemas (4º semestre)
-- 🌍 **Localização:** Fortaleza - CE
-- 📧 **E-mail:** pedrobatistane@gmail.com
-- 💼 **LinkedIn:** [linkedin.com/in/pedro-batista-neto](https://www.linkedin.com/in/pedro-batista-neto/)
+- Python e Pandas
+- SQL, PostgreSQL e MySQL
+- Apache Airflow
+- Docker
+- ETL e pipelines de dados
+- Git e GitHub
+- Power BI e Excel
 
----
+## Projetos em destaque
 
-## 🛠️ Tecnologias que estou aprendendo
+- [airflow-data-pipeline](https://github.com/Pedrobatista2024/airflow-data-pipeline) — pipeline orquestrado com Apache Airflow e Docker, com camadas raw, silver e gold, qualidade de dados na camada silver, idempotência e testes automatizados.
+- [etl-precos-notebooks](https://github.com/Pedrobatista2024/etl-precos-notebooks) — projeto em equipe de ETL de preços de notebooks do Mercado Livre, com coleta via Scrapy, tratamento com Pandas, MySQL e dashboard em Power BI.
+- [data-warehouse-modelagem-dimensional](https://github.com/Pedrobatista2024/data-warehouse-modelagem-dimensional) — modelagem dimensional de um data warehouse simulado, com tabelas fato e dimensão, camadas e consultas SQL.
+- [pipeline-goldwatch](https://github.com/Pedrobatista2024/pipeline-goldwatch) — pipeline em Python que coleta cotações de dólar e ouro da AwesomeAPI e grava o histórico em SQLite.
+- [analise-dados-python-pandas](https://github.com/Pedrobatista2024/analise-dados-python-pandas) — análise de dados com Python e Pandas para responder a perguntas de negócio.
 
-- 🐍 Python (intermediario)
-- 📜 JavaScript (básico)
-- 📊 SQL
-- 📊 Apache airflow
-- 📊 docker
-- 📊 Apache spark
+## Contato
 
----
-
-## 🚀 Objetivo
-
-- Busco oportunidades para aplicar meus conhecimentos, colaborar em projetos interessantes e continuar evoluindo na área de engenharia e análise de dados.
-
----
-
-🚀 Habilidades e Tecnologias
-<div align="center">
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-<img src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/MySQL-00758F?style=for-the-badge&logo=mysql&logoColor=white" />
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
-<img src="https://img.shields.io/badge/ETL-A0C35A?style=for-the-badge&logo=data-transfer&logoColor=white" />
-<img src="https://img.shields.io/badge/Pipelines-D9D9D9?style=for-the-badge&logo=data-transfer&logoColor=black" />
-<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" />
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=power-bi&logoColor=black" />
-
-</div>
-
----
-## 📊 Estatísticas do GitHub
-
-<div align="center">
-  <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=Pedrobatista2024&theme=tokyonight&hide_border=false" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pedrobatista2024&layout=compact&langs_count=6&theme=tokyonight&hide=Jupyter%20Notebook,HTML" />
-</div>
-
-
-
+- LinkedIn: [linkedin.com/in/pedro-batista-neto](https://www.linkedin.com/in/pedro-batista-neto/)
+- E-mail: pedrobatistane@gmail.com
+- Localização: Fortaleza-CE
